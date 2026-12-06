@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.7.0
+
+- OpenInvento release: [v1.7.0](https://github.com/openinvento/openinvento/releases/tag/v1.7.0)
+
+
 ## 1.6.3
 
 - OpenInvento release: [v1.6.3](https://github.com/openinvento/openinvento/releases/tag/v1.6.3)

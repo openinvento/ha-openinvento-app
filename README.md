@@ -12,7 +12,7 @@ Or open the OpenInvento app directly; the repository is added first if needed:
 
 [![Open your Home Assistant instance and show the dashboard of the OpenInvento app.](https://my.home-assistant.io/badges/supervisor_app.svg)](https://my.home-assistant.io/redirect/supervisor_app/?app=6483f44e_openinvento&repository_url=https%3A%2F%2Fgithub.com%2Fopeninvento%2Fha-openinvento-app)
 
-Alternatively, add it manually: open **Settings → Apps → App store → ⋮ → Repositories** and add:
+Alternatively, add it manually: open **Settings → Apps → Install app → ⋮ → Repositories**, enter the URL below, and select **Add**:
 
 `https://github.com/openinvento/ha-openinvento-app`
 

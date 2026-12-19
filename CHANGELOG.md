@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.0
+
+- OpenInvento release: [v1.8.0](https://github.com/openinvento/openinvento/releases/tag/v1.8.0)
+
+
 ## 1.7.0
 
 - OpenInvento release: [v1.7.0](https://github.com/openinvento/openinvento/releases/tag/v1.7.0)

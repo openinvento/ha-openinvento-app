@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.10.0
+
+- OpenInvento release: [v1.10.0](https://github.com/openinvento/openinvento/releases/tag/v1.10.0)
+
+
 ## 1.9.1
 
 - OpenInvento release: [v1.9.1](https://github.com/openinvento/openinvento/releases/tag/v1.9.1)
